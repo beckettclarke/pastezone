@@ -49,6 +49,9 @@ button{font:inherit;color:inherit}
   user-select:none;
   -webkit-user-drag:none;
 }
+body.no-bg #background,
+body.no-bg #scrim{display:none}
+
 #scrim{
   position:fixed;
   inset:0;

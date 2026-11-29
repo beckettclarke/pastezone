@@ -540,6 +540,7 @@ var DEFAULTS = {
   width:900,
   dim:0.42,
   anim:'glow',
+  hideBg:false,
   pinBar:true,
   spellcheck:false,
   closeAfterRun:true
@@ -568,6 +569,7 @@ function applySettings(){
   root.setProperty('--measure', settings.width + 'px');
   root.setProperty('--dim', settings.dim);
   document.body.classList.toggle('pin-bar', settings.pinBar);
+  document.body.classList.toggle('no-bg', settings.hideBg);
   zone.spellcheck = settings.spellcheck;
   closeAfterRun = settings.closeAfterRun;
   if (settings.anim !== animStyle) setAnimStyle(settings.anim);
